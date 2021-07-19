@@ -1,0 +1,3 @@
+Welcome to the Hack wiki!
+
+Follow the HackTree branches to success...
